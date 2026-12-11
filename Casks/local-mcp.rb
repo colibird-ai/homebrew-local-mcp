@@ -1,6 +1,6 @@
 cask "local-mcp" do
-  version "3.0.455"
-  sha256 "baaf72f0263b7ad1ecdf981ef04f7f97372af2e88d2d75bbcc20967cd24fd77d"
+  version "3.0.456"
+  sha256 "125cf2d8596d8991316a66b3014934552d78b8ec5ac6be276390247d33c94f89"
 
   url "https://download.local-mcp.com/LocalMCP-#{version}.dmg"
   name "Local MCP"
